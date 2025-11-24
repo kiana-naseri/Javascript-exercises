@@ -1,0 +1,15 @@
+<html>
+    <head>
+        <script>
+            //حذف property های با مقدار null/undefined
+            let employee = { name: "kiana", age: 21, department: undefined, salary: null };
+            let newEmployee = {};
+            for (let i in employee) {
+            if (employee[i] !== null && employee[i] !== undefined) {
+                newEmployee[i] = employee[i];
+            }
+            }
+            console.log(newEmployee);
+        </script>
+    </head>
+</html>
